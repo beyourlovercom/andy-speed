@@ -247,3 +247,101 @@ reconcile a safe staging environment and test full transaction/
 attribution flows with synthetic data. Rehearse independently, then
 seek release approval. Keep all CSS/JS changes excluded and do not
 touch PairDoll.
+
+## S4 extension: independent Woo 11.3.2 commerce and attribution (2026-12-25)
+
+This is an additional real-runtime control test, not a WWW checkout test.
+A fresh private MySQL 8.4 socket-only database was initialized, WordPress
+7.2 and WooCommerce 11.3.2 program files copied from an already
+authorized isolated fixture, and ONLY synthetic products, variation,
+coupon, tax, shipping and address data created. No production database,
+users, credentials, orders, live gateway or real analytics SDK copied.
+A minimal synthetic theme uses the same scope slug, not the actual
+Shoptimizer theme. Woo external HTTP/mail/webhooks/real orders blocked;
+the only available gateway throws on process_payment. The isolated
+database was stopped after tests; no live service touched.
+
+[Structured evidence](byl-mobile-v1-isolated-commerce-evidence.json)
+contains all three PHP runs and six browser runs, exact source/script
+hashes, and no real customer data. The reproduction helpers under
+scripts/fixtures/byl-woo are for the isolated fixture only.
+
+### Actual Woo commerce result: 129/129 assertions, exact parity
+
+Each OFF, ALL gates ON and KILL run passed 43 actual PHP runtime checks.
+The three result objects (apart from mode label) match exactly:
+- Real add, increase/reduce, remove/restore; actual variable product
+  selected at 25 and stock limit 5 rejected excess quantity.
+- Cart product subtotal 80.00, fixed coupon 10.00, flat shipping 5.00,
+  product tax 7.00, shipping tax 0.50, total 82.50; repeated exact totals.
+  Invalid coupon rejected, event count for valid coupon 1, no duplicate
+  cart actions compared with baseline.
+- Real Woo default currency USD; synthetic display currency hook EUR
+  preserved. This is not actual YayCurrency conversion/rounding.
+- Real checkout validation: 10 billing/9 shipping fields, valid
+  synthetic address and shipping selected accepted; invalid email and
+  missing country rejected. Only synthetic no-submit gateway present;
+  validated twice without calling payment or order processing.
+- Real Woo order attribution 16 fields, native element and
+  sourcebuster-js -> wc-order-attribution dependency order preserved.
+- All real cart/query contexts fail closed to original image attrs;
+  no inventory decrement; zero orders by Woo API and legacy SQL.
+  No checkout submission, payment or external network request.
+
+### Actual native Woo attribution browser test: equivalent modes,
+not fully correct consent behavior
+
+Six fresh headless Chrome contexts, OFF/ON/KILL x consent initially
+true/false. Fixture document and the two exact Woo 11.3.2 scripts
+fulfilled from local files by DevTools; DNS denied and every other
+request blocked; synthetic UTM source/medium/campaign only. All six
+loaded in correct script order with 0 JS exceptions and 0 external HTTP.
+Two native attribution groups deduplicated to one with 16 unique inputs;
+API values and Sourcebuster cookies respect grant/revoke in every mode.
+The three output objects for each initial-consent state are identical
+apart from mode. However **existing baseline failure independently
+reproduced**:
+- Starting consent true, revoke tracking clears all seven synthetic
+  Sourcebuster cookies and returns null API attribution; existing 16
+  checkout hidden inputs retain previous values.
+- Starting consent false, grant tracking fills API attribution and
+  cookies but the 16 existing hidden inputs remain empty.
+- The real upgraded custom element has an own `values` property and
+  no own `_values` property in all six runs. The copied native JS
+  initializes values before defining the custom element; constructor
+  checks `_values`, leaving the own `values` property capable of
+  shadowing its prototype setter. The behavior was observed in the
+  synthetic fixture; production custom template/script timing may differ.
+
+This is **not caused by Andy Speed** (original OFF has the same issue).
+Do not infer that WWW has the issue without its actual checkout/consent
+configuration and browser evidence. Do not fix or replace third-party
+Woo source in this Speed project. Isolate a separate review of consent
+transitions if reproduced on actual authorized staging. Native Woo
+core transaction equivalence has improved substantially; full WWW
+GTM4WP/AffiliateWP/consent manager, YayCurrency, Andy Commerce, real
+gateway, custom Shoptimizer checkout and dynamic browser parity remain
+UNVERIFIED. Production remains NO-GO.
+
+### WWW source read-access boundary
+
+Read-only WordPress connector confirms active Shoptimizer Child.
+Homepage ID3 stored modified 2026-07-28 11:31 and stored body contains
+09/10/05 banner references; it is not today's actual rendered 17/15
+carousel. Connector metadata does not expose current PHP source.
+Fresh public HTML confirmed actual first banner17 and two banner15
+preloads, but does not prove the production template or Rocket row.
+Known 007 Windows authorized WWW backup folders contain historical
+functions.php (2026-12-12 final-readback hash
+1576f1553e8dd84625444cac51745465af7ff8143fa41965207d8bb93a0ff60d),
+not current front-page.php. Previous WWW SSH remains unverified, China
+Mac unavailable, and 007 read-only browser list-tabs plan was denied.
+No repeat authorization, bypass or guessed production SSH.
+
+Next needed from Owner's authorized WWW file manager: source-only
+front-page.php and any actual included hero/header/logo source, plus
+narrow read-only WP Rocket homepage LCP/preload metadata identifying
+banner15 and its owner (no full DB/config/account secrets). Only then
+prepare exact branch adapter and separate isolated staging review.
+All current LOCAL defaults stay OFF; draft PR only, no Stable release
+or production deployment.

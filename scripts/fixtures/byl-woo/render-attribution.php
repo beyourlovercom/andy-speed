@@ -1,0 +1,21 @@
+<?php
+if(PHP_SAPI!=='cli')exit(1);
+$mode=$argv[1]??'off';$allow=($argv[2]??'yes')==='yes';if(!in_array($mode,['off','on','kill'],true))exit(2);
+$_SERVER['REQUEST_METHOD']='GET';$_SERVER['HTTP_HOST']='local.beyourlover.com';$_SERVER['SERVER_NAME']='local.beyourlover.com';$_SERVER['SERVER_PORT']='443';$_SERVER['HTTPS']='on';$_SERVER['REQUEST_URI']='/?utm_source=fixture_source&utm_medium=fixture_medium&utm_campaign=fixture_campaign';$_SERVER['QUERY_STRING']='utm_source=fixture_source&utm_medium=fixture_medium&utm_campaign=fixture_campaign';
+$_GET=['utm_source'=>'fixture_source','utm_medium'=>'fixture_medium','utm_campaign'=>'fixture_campaign'];$_POST=[];$_COOKIE=[];
+define('WP_USE_THEMES',true);
+$opts=['mode'=>$mode==='off'?'audit':'safe','emergency_off'=>$mode!=='on','byl_home_offscreen_images'=>$mode!=='off','byl_home_first_image_preload'=>$mode!=='off','byl_responsive_logo'=>$mode!=='off'];
+$GLOBALS['wp_filter']['pre_option_andy_speed_settings_v1'][10][]=['function'=>static function()use($opts){return $opts;},'accepted_args'=>0];
+require __DIR__.'/wordpress/wp-load.php';
+if(DB_NAME!=='andy_speed_fixture'||Andy_Speed_Byl_Images::feature_on(Andy_Speed_Byl_Images::LOGO)!==($mode==='on'))throw new RuntimeException('Fixture mismatch');
+wp();
+if(Andy_Speed_Byl_Images::page_scope())throw new RuntimeException('UTM route should be excluded');
+add_filter('wc_order_attribution_allow_tracking',static function()use($allow){return $allow;},PHP_INT_MAX,1);
+$controller=wc_get_container()->get(Automattic\WooCommerce\Internal\Orders\OrderAttributionController::class);
+ob_start();$controller->stamp_html_element();$controller->stamp_html_element();$groups=ob_get_clean();
+do_action('wp_enqueue_scripts');
+ob_start();wp_scripts()->do_items(['sourcebuster-js','wc-order-attribution']);$tags=ob_get_clean();
+if(strpos($tags,'wc_order_attribution')===false||strpos($tags,'sourcebuster')===false)throw new RuntimeException('Attribution scripts not rendered');
+$html='<!doctype html><html><head><meta charset="utf-8"><title>Synthetic Woo attribution</title></head><body><form id="fixture-checkout" action="#" method="post">'.$groups.'</form>'.$tags.'</body></html>';
+file_put_contents(__DIR__.'/attribution-'.$mode.'-'.($allow?'yes':'no').'.html',$html,LOCK_EX);
+echo json_encode(['mode'=>$mode,'allow'=>$allow,'scope'=>false,'groups'=>substr_count($groups,'<wc-order-attribution-inputs>'),'bytes'=>strlen($html)])."\n";
