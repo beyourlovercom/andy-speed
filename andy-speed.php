@@ -2,7 +2,7 @@
 /**
  * Plugin Name: Andy Speed
  * Description: Independent read-only performance audit and opt-in, reversible WordPress integration gates.
- * Version: 0.2.1
+ * Version: 0.2.2-dev
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: beyourlovercom
@@ -14,7 +14,7 @@ defined( 'ABSPATH' ) || exit;
 
 if ( ! class_exists( 'Andy_Speed' ) ) {
 final class Andy_Speed {
-    const VERSION = '0.2.1';
+    const VERSION = '0.2.2-dev';
     const OPTION = 'andy_speed_settings_v1';
     const SLUG = 'andy-speed';
 
@@ -25,6 +25,9 @@ final class Andy_Speed {
             'analytics_diagnostics_debug_only' => false,
             'byl_v3_common_css_bundle' => false,
             'newsletter_defer' => false,
+            'byl_home_offscreen_images' => false,
+            'byl_home_first_image_preload' => false,
+            'byl_responsive_logo' => false,
         );
     }
 
@@ -40,6 +43,9 @@ final class Andy_Speed {
             'analytics_diagnostics_debug_only' => ! empty( $raw['analytics_diagnostics_debug_only'] ),
             'byl_v3_common_css_bundle' => ! empty( $raw['byl_v3_common_css_bundle'] ),
             'newsletter_defer' => ! empty( $raw['newsletter_defer'] ),
+            'byl_home_offscreen_images' => ! empty( $raw['byl_home_offscreen_images'] ),
+            'byl_home_first_image_preload' => ! empty( $raw['byl_home_first_image_preload'] ),
+            'byl_responsive_logo' => ! empty( $raw['byl_responsive_logo'] ),
         );
     }
 
@@ -138,6 +144,8 @@ final class Andy_Speed {
         add_filter( 'andy_speed_byl_v3_common_css_bundle', array( __CLASS__, 'byl_v3_common_css_bundle' ), 10, 1 );
         add_action( 'wp_enqueue_scripts', array( __CLASS__, 'maybe_defer_newsletter' ), 1000 );
         add_action( 'wp_enqueue_scripts', array( __CLASS__, 'maybe_bundle_theme_css' ), 1001 );
+        require_once __DIR__ . '/includes/byl-images.php';
+        Andy_Speed_Byl_Images::boot();
         if ( ! is_admin() ) { return; }
         add_action( 'admin_menu', array( __CLASS__, 'menu' ) );
         add_action( 'admin_post_andy_speed_settings', array( __CLASS__, 'save' ) );
@@ -350,6 +358,9 @@ final class Andy_Speed {
                 <p class="description">Effective only if the source-side Core compatibility PR is installed and this switch is enabled with emergency OFF cleared. This does not disable GTM, tracking or analytics business logic.</p></td></tr>
                 <tr><th>Core Newsletter JS</th><td><label><input type="checkbox" name="andy_speed[newsletter_defer]" value="1" <?php checked( $settings['newsletter_defer'] ); ?>> Add defer to the Core-owned Newsletter script (never unload it)</label><p class="description">Keeps newsletter forms and confirmation/unsubscribe token actions available. Core compatibility required.</p></td></tr>
                 <tr><th>BYL V3 CSS bundle</th><td><label><input type="checkbox" name="andy_speed[byl_v3_common_css_bundle]" value="1" <?php checked( $settings['byl_v3_common_css_bundle'] ); ?>> Use the verified common CSS bundle on compatible BYL V3 themes</label><p class="description">Disabled by default. Requires the separate BYL theme PR, and fails closed to individual stylesheets when any source checksum differs.</p></td></tr>
+                <tr><th>BYL Mobile: offscreen images</th><td><label><input type="checkbox" name="andy_speed[byl_home_offscreen_images]" value="1" <?php checked( $settings['byl_home_offscreen_images'] ); ?>> Lower priority of verified home image slots</label><p class="description">LOCAL only; explicit template handoff. No URL or dimension changes.</p></td></tr>
+                <tr><th>BYL Mobile: first image preload</th><td><label><input type="checkbox" name="andy_speed[byl_home_first_image_preload]" value="1" <?php checked( $settings['byl_home_first_image_preload'] ); ?>> Preload the verified first picture at each breakpoint</label><p class="description">LOCAL only; skips when another preload owner or unknown image preloads exist.</p></td></tr>
+                <tr><th>BYL Mobile: responsive logo</th><td><label><input type="checkbox" name="andy_speed[byl_responsive_logo]" value="1" <?php checked( $settings['byl_responsive_logo'] ); ?>> Use verified smaller logo candidates</label><p class="description">LOCAL only; original source remains as fallback.</p></td></tr>
                 </tbody></table>
                 <?php submit_button( 'Save Andy Speed settings' ); ?>
             </form>

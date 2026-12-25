@@ -21,3 +21,14 @@ Andy Speed to avoid replacing concurrent Dev Theme/Commerce/Currency changes.
 - Rebuild from verified site source and re-UAT when a source changes.
 
 This adapter is explicitly not a universal CSS minifier or caching feature.
+
+## 0.2.2-dev - BYL Mobile V1.0 LOCAL candidate
+
+Three optional per-site gates for named home image slots, same-source
+first-picture preloads, and verified responsive custom-logo assets.
+The candidate operates only on LOCAL, anonymous GET requests in Safe
+mode and fails closed on commerce sessions, routes or unknown structures.
+All remain OFF by default; no new CSS/JS/cache system and no WWW release.
+
+See [LOCAL engineering evidence and rollback](docs/performance/byl-mobile-v1-local.md).
+The stable 0.2.1 immutable release remains unchanged.
