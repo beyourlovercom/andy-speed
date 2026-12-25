@@ -1,0 +1,3417 @@
+{
+  "scope": "Owner-supplied WWW front-page.php with LOCAL WordPress runtime; no WWW changes, persistent LOCAL gates OFF; dynamic, writes and non-approved third-party requests blocked. Not measured real WWW.",
+  "valid_runs": 45,
+  "descriptor": "3 rounds each M/W/D x OFF/OFFSCREEN/PRELOAD/LOGO/KILL; first overlapping M block excluded and re-run separately; 3 initial smoke and 2 diagnostic smoke not part of 45",
+  "source_sha256": "3a6ce834dbaa63077a5690b3e620da111e249b401e88025e378b6963750d7ba9",
+  "candidate_sha256": "96723d0b3dccc6e82a825c2170804a9e7fe59a7426dd7540ba38dffd90d16c6e",
+  "groups": [
+    {
+      "env": "M",
+      "mode": "off",
+      "n": 3,
+      "LCP_ms_median": 1844,
+      "LCP_ms_raw": [
+        1848,
+        1744,
+        1844
+      ],
+      "CLS_median": 0.00019835537313419942,
+      "TBT_window_ms_median": 150,
+      "completed_requests_median": 176,
+      "bytes_median": 6545633
+    },
+    {
+      "env": "M",
+      "mode": "offscreen",
+      "n": 3,
+      "LCP_ms_median": 1600,
+      "LCP_ms_raw": [
+        1600,
+        1644,
+        1572
+      ],
+      "CLS_median": 0,
+      "TBT_window_ms_median": 148,
+      "completed_requests_median": 175,
+      "bytes_median": 5867179
+    },
+    {
+      "env": "M",
+      "mode": "preload",
+      "n": 3,
+      "LCP_ms_median": 1884,
+      "LCP_ms_raw": [
+        1884,
+        1800,
+        1900
+      ],
+      "CLS_median": 0.00019835537313419942,
+      "TBT_window_ms_median": 155,
+      "completed_requests_median": 176,
+      "bytes_median": 6546048
+    },
+    {
+      "env": "M",
+      "mode": "logo",
+      "n": 3,
+      "LCP_ms_median": 1820,
+      "LCP_ms_raw": [
+        1820,
+        1840,
+        1736
+      ],
+      "CLS_median": 0.00019835537313419942,
+      "TBT_window_ms_median": 150,
+      "completed_requests_median": 176,
+      "bytes_median": 6473536
+    },
+    {
+      "env": "M",
+      "mode": "kill",
+      "n": 3,
+      "LCP_ms_median": 1804,
+      "LCP_ms_raw": [
+        1800,
+        1804,
+        1808
+      ],
+      "CLS_median": 0.00019835537313419942,
+      "TBT_window_ms_median": 151,
+      "completed_requests_median": 176,
+      "bytes_median": 6542084
+    },
+    {
+      "env": "W",
+      "mode": "off",
+      "n": 3,
+      "LCP_ms_median": 6124,
+      "LCP_ms_raw": [
+        6312,
+        5968,
+        6124
+      ],
+      "CLS_median": 0.0006075426754098758,
+      "TBT_window_ms_median": 142,
+      "completed_requests_median": 176,
+      "bytes_median": 6543430
+    },
+    {
+      "env": "W",
+      "mode": "offscreen",
+      "n": 3,
+      "LCP_ms_median": 2704,
+      "LCP_ms_raw": [
+        2792,
+        2704,
+        2568
+      ],
+      "CLS_median": 0.00019835537313419942,
+      "TBT_window_ms_median": 144,
+      "completed_requests_median": 175,
+      "bytes_median": 5866930
+    },
+    {
+      "env": "W",
+      "mode": "preload",
+      "n": 3,
+      "LCP_ms_median": 6312,
+      "LCP_ms_raw": [
+        6320,
+        6312,
+        6248
+      ],
+      "CLS_median": 0.000425047228144713,
+      "TBT_window_ms_median": 143,
+      "completed_requests_median": 176,
+      "bytes_median": 6543760
+    },
+    {
+      "env": "W",
+      "mode": "logo",
+      "n": 3,
+      "LCP_ms_median": 5728,
+      "LCP_ms_raw": [
+        5712,
+        5728,
+        5740
+      ],
+      "CLS_median": 0.000425047228144713,
+      "TBT_window_ms_median": 148,
+      "completed_requests_median": 176,
+      "bytes_median": 6474071
+    },
+    {
+      "env": "W",
+      "mode": "kill",
+      "n": 3,
+      "LCP_ms_median": 3336,
+      "LCP_ms_raw": [
+        3336,
+        3304,
+        3344
+      ],
+      "CLS_median": 0.00019835537313419942,
+      "TBT_window_ms_median": 148,
+      "completed_requests_median": 176,
+      "bytes_median": 6542341
+    },
+    {
+      "env": "D",
+      "mode": "off",
+      "n": 3,
+      "LCP_ms_median": 1416,
+      "LCP_ms_raw": [
+        1508,
+        1416,
+        1388
+      ],
+      "CLS_median": 0.0007650374717346108,
+      "TBT_window_ms_median": 36,
+      "completed_requests_median": 175,
+      "bytes_median": 5843402
+    },
+    {
+      "env": "D",
+      "mode": "offscreen",
+      "n": 3,
+      "LCP_ms_median": 1392,
+      "LCP_ms_raw": [
+        1392,
+        1284,
+        1540
+      ],
+      "CLS_median": 0.0008431690859696503,
+      "TBT_window_ms_median": 34,
+      "completed_requests_median": 174,
+      "bytes_median": 5168265
+    },
+    {
+      "env": "D",
+      "mode": "preload",
+      "n": 3,
+      "LCP_ms_median": 1528,
+      "LCP_ms_raw": [
+        1364,
+        1560,
+        1528
+      ],
+      "CLS_median": 0.0008431690859696503,
+      "TBT_window_ms_median": 37,
+      "completed_requests_median": 179,
+      "bytes_median": 5921777
+    },
+    {
+      "env": "D",
+      "mode": "logo",
+      "n": 3,
+      "LCP_ms_median": 1364,
+      "LCP_ms_raw": [
+        1376,
+        1364,
+        1288
+      ],
+      "CLS_median": 0.0007650374717346108,
+      "TBT_window_ms_median": 36,
+      "completed_requests_median": 175,
+      "bytes_median": 5774130
+    },
+    {
+      "env": "D",
+      "mode": "kill",
+      "n": 3,
+      "LCP_ms_median": 1448,
+      "LCP_ms_raw": [
+        1448,
+        1544,
+        1428
+      ],
+      "CLS_median": 0.0008431690859696503,
+      "TBT_window_ms_median": 37,
+      "completed_requests_median": 179,
+      "bytes_median": 5921538
+    }
+  ],
+  "observations": [
+    {
+      "env": "M",
+      "mode": "off",
+      "iteration": 2,
+      "LCP_ms": 1744,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0,
+      "TBT_window_ms": 157,
+      "FCP_ms": 1432,
+      "completed_requests": 176,
+      "bytes": 6542026,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76106,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120145,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112254,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118211,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323735,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848599,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675128,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "offscreen",
+      "iteration": 2,
+      "LCP_ms": 1644,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0,
+      "TBT_window_ms": 147,
+      "FCP_ms": 1488,
+      "completed_requests": 175,
+      "bytes": 5870656,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75974,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120126,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112019,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118195,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323762,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848614,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "preload",
+      "iteration": 2,
+      "LCP_ms": 1800,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 159,
+      "FCP_ms": 1592,
+      "completed_requests": 176,
+      "bytes": 6546048,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [
+        "mobile-home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120178,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75956,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112023,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118218,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323687,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848740,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675159,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "logo",
+      "iteration": 2,
+      "LCP_ms": 1840,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0,
+      "TBT_window_ms": 150,
+      "FCP_ms": 1460,
+      "completed_requests": 176,
+      "bytes": 6472712,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 129,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6378,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120133,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112254,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118193,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323704,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848567,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675146,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "kill",
+      "iteration": 2,
+      "LCP_ms": 1804,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00038422811598847904,
+      "TBT_window_ms": 151,
+      "FCP_ms": 1520,
+      "completed_requests": 176,
+      "bytes": 6545660,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75970,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120238,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112127,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118272,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323705,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848580,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675178,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "off",
+      "iteration": 3,
+      "LCP_ms": 1844,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 145,
+      "FCP_ms": 1532,
+      "completed_requests": 176,
+      "bytes": 6545728,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76096,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120150,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112049,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118211,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323732,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848664,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675207,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "offscreen",
+      "iteration": 3,
+      "LCP_ms": 1572,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 173,
+      "FCP_ms": 1304,
+      "completed_requests": 175,
+      "bytes": 5867179,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75976,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120183,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112178,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118201,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323702,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848768,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "preload",
+      "iteration": 3,
+      "LCP_ms": 1900,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 155,
+      "FCP_ms": 1580,
+      "completed_requests": 176,
+      "bytes": 6546013,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [
+        "mobile-home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120137,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75986,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112030,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118385,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323858,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848653,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675216,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "logo",
+      "iteration": 3,
+      "LCP_ms": 1736,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 150,
+      "FCP_ms": 1636,
+      "completed_requests": 176,
+      "bytes": 6476178,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 129,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6354,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120131,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112024,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118212,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323718,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848584,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675147,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "kill",
+      "iteration": 3,
+      "LCP_ms": 1808,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0,
+      "TBT_window_ms": 163,
+      "FCP_ms": 1624,
+      "completed_requests": 176,
+      "bytes": 6542065,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76149,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120130,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112071,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118198,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323705,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848719,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675154,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "off",
+      "iteration": 1,
+      "LCP_ms": 6312,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00038422811598847904,
+      "TBT_window_ms": 142,
+      "FCP_ms": 2360,
+      "completed_requests": 176,
+      "bytes": 6543430,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75977,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120134,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112029,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118214,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323705,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848605,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675269,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "offscreen",
+      "iteration": 1,
+      "LCP_ms": 2792,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 145,
+      "FCP_ms": 2208,
+      "completed_requests": 175,
+      "bytes": 5866930,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75962,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120126,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112246,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118193,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323739,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848596,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "preload",
+      "iteration": 1,
+      "LCP_ms": 6320,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00038422811598847904,
+      "TBT_window_ms": 143,
+      "FCP_ms": 2472,
+      "completed_requests": 176,
+      "bytes": 6543748,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [
+        "mobile-home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120293,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76147,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112058,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118198,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323713,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848726,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675181,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "logo",
+      "iteration": 1,
+      "LCP_ms": 5712,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00038422811598847904,
+      "TBT_window_ms": 140,
+      "FCP_ms": 2236,
+      "completed_requests": 176,
+      "bytes": 6474174,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 129,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6367,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120242,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112022,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118272,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323703,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848598,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675140,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "kill",
+      "iteration": 1,
+      "LCP_ms": 3336,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 163,
+      "FCP_ms": 2280,
+      "completed_requests": 176,
+      "bytes": 6542341,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75977,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120125,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112042,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118227,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323910,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848588,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675162,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "off",
+      "iteration": 2,
+      "LCP_ms": 5968,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.0006075426754098758,
+      "TBT_window_ms": 136,
+      "FCP_ms": 2488,
+      "completed_requests": 176,
+      "bytes": 6543420,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75961,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120139,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112039,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118210,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323699,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848820,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675174,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "offscreen",
+      "iteration": 2,
+      "LCP_ms": 2704,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 144,
+      "FCP_ms": 2016,
+      "completed_requests": 175,
+      "bytes": 5866850,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76126,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120161,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112068,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118197,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323710,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848578,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "preload",
+      "iteration": 2,
+      "LCP_ms": 6312,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.000425047228144713,
+      "TBT_window_ms": 138,
+      "FCP_ms": 2332,
+      "completed_requests": 176,
+      "bytes": 6543760,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [
+        "mobile-home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120137,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75967,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112031,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118197,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323692,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848641,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675211,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "logo",
+      "iteration": 2,
+      "LCP_ms": 5728,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.000425047228144713,
+      "TBT_window_ms": 148,
+      "FCP_ms": 2276,
+      "completed_requests": 176,
+      "bytes": 6474014,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 129,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6357,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120127,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112030,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118218,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323691,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848820,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675147,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "kill",
+      "iteration": 2,
+      "LCP_ms": 3304,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00038422811598847904,
+      "TBT_window_ms": 146,
+      "FCP_ms": 2184,
+      "completed_requests": 176,
+      "bytes": 6542259,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75961,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120136,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112020,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118205,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323905,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848574,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675152,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "off",
+      "iteration": 3,
+      "LCP_ms": 6124,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.0006075426754098758,
+      "TBT_window_ms": 144,
+      "FCP_ms": 2356,
+      "completed_requests": 176,
+      "bytes": 6543543,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76147,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120137,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112036,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118195,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323784,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848586,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675232,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "offscreen",
+      "iteration": 3,
+      "LCP_ms": 2568,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 144,
+      "FCP_ms": 1972,
+      "completed_requests": 175,
+      "bytes": 5867014,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76059,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120129,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112024,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118257,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323711,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848619,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "preload",
+      "iteration": 3,
+      "LCP_ms": 6248,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.0006075426754098758,
+      "TBT_window_ms": 143,
+      "FCP_ms": 2460,
+      "completed_requests": 176,
+      "bytes": 6543816,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [
+        "mobile-home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120125,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75969,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112072,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118206,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323918,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848601,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675168,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "logo",
+      "iteration": 3,
+      "LCP_ms": 5740,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.0006075426754098758,
+      "TBT_window_ms": 154,
+      "FCP_ms": 2296,
+      "completed_requests": 176,
+      "bytes": 6474071,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 129,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6370,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120172,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112188,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118221,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323695,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848603,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675305,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "W",
+      "mode": "kill",
+      "iteration": 3,
+      "LCP_ms": 3344,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 148,
+      "FCP_ms": 2208,
+      "completed_requests": 176,
+      "bytes": 6542368,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75963,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120325,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112016,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118197,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323713,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848600,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675162,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "off",
+      "iteration": 1,
+      "LCP_ms": 1508,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0007650374717346108,
+      "TBT_window_ms": 36,
+      "FCP_ms": 1504,
+      "completed_requests": 175,
+      "bytes": 5843327,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75959,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107890,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82919,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104652,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323692,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848569,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675141,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "offscreen",
+      "iteration": 1,
+      "LCP_ms": 1392,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0014747367701903292,
+      "TBT_window_ms": 34,
+      "FCP_ms": 1392,
+      "completed_requests": 178,
+      "bytes": 5245886,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75972,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107843,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82935,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104513,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323685,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848592,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "preload",
+      "iteration": 1,
+      "LCP_ms": 1364,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0014747367701903292,
+      "TBT_window_ms": 35,
+      "FCP_ms": 1364,
+      "completed_requests": 175,
+      "bytes": 5843858,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [
+        "home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107859,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75959,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 83085,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104512,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323693,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848592,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675160,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "logo",
+      "iteration": 1,
+      "LCP_ms": 1376,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0007823774842731911,
+      "TBT_window_ms": 13,
+      "FCP_ms": 1376,
+      "completed_requests": 175,
+      "bytes": 5774113,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 224,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6357,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107875,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82925,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104525,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323690,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848762,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675157,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "kill",
+      "iteration": 1,
+      "LCP_ms": 1448,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0008431690859696503,
+      "TBT_window_ms": 37,
+      "FCP_ms": 1400,
+      "completed_requests": 179,
+      "bytes": 5921538,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75960,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107829,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 83032,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104570,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323739,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848613,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675164,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "off",
+      "iteration": 2,
+      "LCP_ms": 1416,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0014747367701903292,
+      "TBT_window_ms": 36,
+      "FCP_ms": 1272,
+      "completed_requests": 175,
+      "bytes": 5843402,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76059,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107843,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82925,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104520,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323684,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848594,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675262,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "offscreen",
+      "iteration": 2,
+      "LCP_ms": 1284,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0007650374717346108,
+      "TBT_window_ms": 12,
+      "FCP_ms": 1284,
+      "completed_requests": 174,
+      "bytes": 5168265,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75973,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107848,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 83153,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104613,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323710,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848593,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "preload",
+      "iteration": 2,
+      "LCP_ms": 1560,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0008431690859696503,
+      "TBT_window_ms": 37,
+      "FCP_ms": 1392,
+      "completed_requests": 179,
+      "bytes": 5922061,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [
+        "home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107851,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75976,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82939,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104680,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323704,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848619,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675141,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "logo",
+      "iteration": 2,
+      "LCP_ms": 1364,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0007650374717346108,
+      "TBT_window_ms": 37,
+      "FCP_ms": 1252,
+      "completed_requests": 175,
+      "bytes": 5774149,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 224,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6365,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107847,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82929,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104517,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323705,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848756,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675179,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "kill",
+      "iteration": 2,
+      "LCP_ms": 1544,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0008431690859696503,
+      "TBT_window_ms": 37,
+      "FCP_ms": 1280,
+      "completed_requests": 179,
+      "bytes": 5921606,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76039,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107826,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82921,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104534,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323718,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848827,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675172,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "off",
+      "iteration": 3,
+      "LCP_ms": 1388,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0007650374717346108,
+      "TBT_window_ms": 19,
+      "FCP_ms": 1348,
+      "completed_requests": 175,
+      "bytes": 5843567,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75959,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107990,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82920,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104564,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323735,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848617,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675163,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "offscreen",
+      "iteration": 3,
+      "LCP_ms": 1540,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0008431690859696503,
+      "TBT_window_ms": 36,
+      "FCP_ms": 1388,
+      "completed_requests": 174,
+      "bytes": 5168187,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75964,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107859,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82970,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104520,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323831,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848596,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "preload",
+      "iteration": 3,
+      "LCP_ms": 1528,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.000791034697439772,
+      "TBT_window_ms": 37,
+      "FCP_ms": 1272,
+      "completed_requests": 179,
+      "bytes": 5921777,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [
+        "home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 108064,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75973,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82929,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104524,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323708,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848594,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675164,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "logo",
+      "iteration": 3,
+      "LCP_ms": 1288,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0007650374717346108,
+      "TBT_window_ms": 36,
+      "FCP_ms": 1256,
+      "completed_requests": 175,
+      "bytes": 5774130,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 224,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6356,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107977,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 82922,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104511,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323917,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848596,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675171,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "D",
+      "mode": "kill",
+      "iteration": 3,
+      "LCP_ms": 1428,
+      "LCP_asset": "home-banner17.jpg",
+      "CLS": 0.0007823774842731911,
+      "TBT_window_ms": 21,
+      "FCP_ms": 1428,
+      "completed_requests": 175,
+      "bytes": 5843354,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 225,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75970,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner17.jpg",
+          "bytes": 107979,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "bundle-banner-pc.jpg",
+          "bytes": 83145,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "home-banner15.webp",
+          "bytes": 104588,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323709,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848598,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675171,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "off",
+      "iteration": 1,
+      "LCP_ms": 1848,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 150,
+      "FCP_ms": 1528,
+      "completed_requests": 176,
+      "bytes": 6545633,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75967,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120306,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112033,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118205,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323921,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848608,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675328,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "offscreen",
+      "iteration": 1,
+      "LCP_ms": 1600,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0,
+      "TBT_window_ms": 148,
+      "FCP_ms": 1356,
+      "completed_requests": 175,
+      "bytes": 5866879,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76042,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120211,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112059,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118194,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323692,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848597,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "preload",
+      "iteration": 1,
+      "LCP_ms": 1884,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00020927894010259633,
+      "TBT_window_ms": 149,
+      "FCP_ms": 1620,
+      "completed_requests": 176,
+      "bytes": 6546079,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [
+        "mobile-home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120126,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75977,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112028,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118299,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323704,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848632,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675192,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "logo",
+      "iteration": 1,
+      "LCP_ms": 1820,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00038422811598847904,
+      "TBT_window_ms": 137,
+      "FCP_ms": 1596,
+      "completed_requests": 176,
+      "bytes": 6473536,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 129,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6406,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120283,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112022,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118211,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323693,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848586,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675177,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "kill",
+      "iteration": 1,
+      "LCP_ms": 1800,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 135,
+      "FCP_ms": 1584,
+      "completed_requests": 176,
+      "bytes": 6542084,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76004,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120122,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112022,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118241,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323739,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848564,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675175,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "excluded_overlapping_runs": [
+    {
+      "env": "M",
+      "mode": "off",
+      "iteration": 1,
+      "LCP_ms": 2396,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.0006483617875661096,
+      "TBT_window_ms": 233,
+      "FCP_ms": 1872,
+      "completed_requests": 176,
+      "bytes": 6545818,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76148,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120161,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112024,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118310,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323686,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848563,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675189,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "offscreen",
+      "iteration": 1,
+      "LCP_ms": 1572,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 181,
+      "FCP_ms": 1384,
+      "completed_requests": 175,
+      "bytes": 5867079,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 76006,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120136,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112022,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118280,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323731,
+          "priority": "Low",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848694,
+          "priority": "Low",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "preload",
+      "iteration": 1,
+      "LCP_ms": 1912,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 185,
+      "FCP_ms": 1560,
+      "completed_requests": 176,
+      "bytes": 6546148,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [
+        "mobile-home-banner17.jpg"
+      ],
+      "asset_requests": [
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120152,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75960,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112032,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118202,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323691,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848578,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675341,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "logo",
+      "iteration": 1,
+      "LCP_ms": 1800,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00038422811598847904,
+      "TBT_window_ms": 168,
+      "FCP_ms": 1484,
+      "completed_requests": 176,
+      "bytes": 6474032,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-300x51.webp",
+      "logo_width": 129,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-300x51.webp",
+          "bytes": 6458,
+          "priority": "Medium",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120221,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112022,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118388,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323706,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848589,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675157,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "env": "M",
+      "mode": "kill",
+      "iteration": 1,
+      "LCP_ms": 1768,
+      "LCP_asset": "mobile-home-banner17.jpg",
+      "CLS": 0.00019835537313419942,
+      "TBT_window_ms": 145,
+      "FCP_ms": 1560,
+      "completed_requests": 176,
+      "bytes": 6544832,
+      "blocked": 12,
+      "page_errors": 1,
+      "allowed_failures": 0,
+      "fetch_errors": 0,
+      "logo_asset": "logo-slogan-red-1-scaled.webp",
+      "logo_width": 130,
+      "matching_preloads": [],
+      "asset_requests": [
+        {
+          "name": "logo-slogan-red-1-scaled.webp",
+          "bytes": 75962,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner17.jpg",
+          "bytes": 120156,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "fixed-mobile-banner01.jpg",
+          "bytes": 112052,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "mobile-home-banner15.webp",
+          "bytes": 118197,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "rugos.jpg",
+          "bytes": 323707,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "minaka-main-pictures.png",
+          "bytes": 848722,
+          "priority": "High",
+          "status": 200
+        },
+        {
+          "name": "creator-signed-edtions-scaled.png",
+          "bytes": 675161,
+          "priority": "High",
+          "status": 200
+        }
+      ]
+    }
+  ],
+  "smoke": [
+    {
+      "mode": "off",
+      "complete": true,
+      "allowed_failed": 0,
+      "interaction": null
+    },
+    {
+      "mode": "all",
+      "complete": true,
+      "allowed_failed": 0,
+      "interaction": {
+        "carouselBefore": 1,
+        "carouselAfter": 2,
+        "targets": [
+          {
+            "loaded": true,
+            "src": "https://img.beyourlover.com/2026/11/28093759/rugos.jpg"
+          },
+          {
+            "loaded": true,
+            "src": "https://img.beyourlover.com/2026/06/16065328/minaka-main-pictures.png"
+          },
+          {
+            "loaded": true,
+            "src": "https://img.beyourlover.com/2026/09/14054606/creator-signed-edtions-scaled.png"
+          }
+        ],
+        "search": true,
+        "cart": true,
+        "review": false
+      }
+    },
+    {
+      "mode": "kill",
+      "complete": true,
+      "allowed_failed": 0,
+      "interaction": null
+    }
+  ],
+  "error_diagnostic": [
+    {
+      "mode": "off",
+      "errors": [
+        {
+          "text": "Uncaught (in promise)",
+          "description": "TypeError: Failed to fetch",
+          "line": 1808,
+          "column": 2,
+          "url": "/"
+        }
+      ],
+      "count": 1
+    },
+    {
+      "mode": "all",
+      "errors": [
+        {
+          "text": "Uncaught (in promise)",
+          "description": "TypeError: Failed to fetch",
+          "line": 1810,
+          "column": 2,
+          "url": "/"
+        }
+      ],
+      "count": 1
+    }
+  ],
+  "rocket_owner_simulated": "273 resources exact OFF parity, zero added preload; actual WWW active 3.23.1 and public data-rocket-preload marker, source DB rows unverified."
+}
