@@ -142,3 +142,108 @@ Production deployment remains NO-GO. Requires same-source WWW adapter
 review, scoped existing preload ownership, LOCAL/WWW version parity or
 a safe equivalent staging environment, full transaction/attribution
 regression and separate explicit owner release approval.
+
+## Completed measurement results (45/45 valid)
+
+Each cell is the median of three raw runs, seconds; A = original OFF,
+B1 = two LOCAL image slots, B2 = same-source preload, B3 = logo,
+R = emergency OFF. Raw samples and all other metrics in
+[local evidence](byl-mobile-v1-local-evidence.json).
+
+| Network | A | B1 | B2 | B3 | R |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Mobile | 4.104 | 3.020 | 4.036 | 3.948 | 4.004 |
+| Weak mobile | 12.340 | 4.112 | 12.248 | 8.828 | 6.092 |
+| Desktop | 1.504 | 1.472 | 1.408 | 1.400 | 1.288 |
+
+All 45 loaded the same true LOCAL first picture (mobile/desktop
+breakpoint correct), no failed allowed static resources, exactly one
+hero request per run. Preload ON matched exactly one breakpoint; other
+modes matched zero. Native image and original logo fallback returned on
+R. No image URL replacement for offscreen slots. Mobile/weak first
+picture is 625 KB and differs from WWW's audited banner17.
+
+Two-slot strategy: creator request deferred in all 9 B1 samples until
+scroll; observed transfer medians 6.514 -> 5.839 MB (M),
+6.512 -> 5.836 MB (W), 5.349 -> 4.674 MB (D). Minaka may still
+download at native lazy threshold but gets lower priority. Mobile and
+weak LCP medians lower than both A and R, **network variability is
+substantial** (W A raw 12.352/9.884/12.340, R 6.092/6.060/6.296,
+B1 4.112/4.072/8.884). Do not claim the entire A-to-B weak difference
+as causal savings; R also changed substantially. Desktop LCP no
+consistent speed gain. Recommend retaining B1 as leading local
+candidate because byte and request evidence is repeatable.
+
+Logo: all 9 B3 selected existing 300x51; measured mobile width
+130->129px, desktop 225->224px; total transfer ~69KB lower; CLS
+essentially unchanged. Recommend B3 as low-risk byte saving, not a
+promised LCP gain. 441w remains DPR-dependent; full src retained.
+Preload: structural pass, no duplicate download, but no repeatable LCP
+benefit against both controls. Keep B2 OFF; WWW Rocket mismatch still
+separate. All persistent settings remain default OFF.
+
+Actual WordPress/Woo cart scope test: 10/10, including actual WC_Cart
+instance, synthetic in-memory cart item without cookies, raw add query,
+session cookie, exact attribute pass-through, and restoration of empty
+cart in the same process. No cart action request, order, checkout
+submission, price mutation or persistent settings write.
+
+Final installed LOCAL SHA256:
+- andy-speed.php: 0966ac6a187295a72d0fffec6aa1e9167ecd2e7e33973ba5ac7ddd5b2aa8e995
+- includes/byl-images.php: ce9d3a74f8100fc3663d83f7e0fd79752bfd48617fa420f7cd55b14659cb6667
+- front-page.php: 4755aa8bf4808e3628fe3fd447e57ab07af472a0fbba4dd4f9b2425c98039021
+- original private backup: 7faffa6a1904d202e30d658d45e09810560ca614948fbcd1d4ec71455da250da
+
+Recheck after final named Rugos source addition (unreferenced LOCAL)
+passed original functions.php/four review file checksums, public
+Coming Soon 200/70,350, exact default settings (no persistent option even
+created), real private renders OFF 336,045B/high15, ALL 336,636B/high12,
+KILL 336,045B/high15. Existing stable signing package exact old SHA
+cce5f9755f7944e4ddbf0776ed87ec3b4d29721101da2d88cff2a0eb84aba9ae
+reproduced without publishing or accessing production signing secrets.
+
+### Browser regression result (11/11) and release boundary
+
+After the 45 performance runs, 10 separate browser loads of real LOCAL
+category, Clock, empty cart, checkout and account render snapshots
+(OFF/ALL pairs) plus one no-JS homepage load all completed. No allowed
+static resource failures. A/B DOM counts equal for each pair:
+category 12 product cards, 12 total sort options across two selectors,
+2 pagination controls, 12 add controls; Clock 11 product-gallery
+elements, 7 review filter controls, 10 gallery DOM thumbnails
+(includes duplicate/hidden elements, not ten unique visible photos),
+4 review sort options, review/form controls. On both OFF and ALL actual
+CusRev gallery modal opened and closed. JavaScript-disabled browser
+loaded hero and both target images after scroll, verifying native
+fallback. These are real browser/static-control checks, not a claim
+about every dynamic endpoint.
+
+Six business groups:
+1. Homepage first frame, carousel slide and quick scroll PASS; search
+   and cart entry controls exist. Subscription submission and live
+   drawer data UNVERIFIED (blocked intentionally).
+2. Category product cards/sort/pagination controls PASS; functional
+   navigation/data changes and live add-to-cart UNVERIFIED.
+3. Product gallery/price/add controls and other resource order PASS;
+   variant/inventory/currency/attribution/add transaction UNVERIFIED.
+4. Empty cart route and exact resource isolation PASS; actual Woo cart
+   in-memory state guard PASS; full coupon, tax, shipping, session
+   recalculation workflow UNVERIFIED.
+5. Checkout route/scope/resource isolation PASS; no payment gateway
+   displayed in this isolated empty-cart LOCAL check. Address, totals,
+   payment SDK and attribution/consent order UNVERIFIED.
+6. Review gallery native popup open/close PASS and existing filter,
+   sort, form controls same. Real AJAX filter/pagination/vote/submission
+   blocked by test design (no review data writes), dynamic behavior
+   UNVERIFIED here. Existing V2.3.3 custom review files unchanged.
+
+Total: 45 performance + 3 smoke + 11 regression = 59 Chrome loads,
+59 PHP candidate assertions + original safety/contract tests and 10
+real WordPress in-process cart guard assertions. All LOCAL persistent
+switches remain OFF. S0 source parity and full business UAT are not
+complete; no production claim. Next step only after authorized scope:
+obtain exact WWW homepage source and owner of existing Rocket preload,
+reconcile a safe staging environment and test full transaction/
+attribution flows with synthetic data. Rehearse independently, then
+seek release approval. Keep all CSS/JS changes excluded and do not
+touch PairDoll.
